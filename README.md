@@ -1,5 +1,7 @@
 # opus-grok-orch
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/MehdiMamas/opus-grok-orch/badge)](https://scorecard.dev/viewer/?uri=github.com/MehdiMamas/opus-grok-orch)
+
 A Cursor setup that keeps raw file contents out of the main model's context, plus a benchmark ("Harbor") that measures whether it helps.
 
 Instead of reading files itself, the parent model hands the reading to a cheaper `file-reader` subagent that runs on Grok and returns only what was asked for. A hook enforces this, and a skill tells the parent how to work this way.
