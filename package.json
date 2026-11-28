@@ -10,7 +10,7 @@
     "bench:smoke": "node bench/src/run.ts --tier smoke"
   },
   "dependencies": {
-    "@cursor/sdk": "^1.0.35"
+    "@cursor/sdk": "^1.5.2"
   },
   "devDependencies": {
     "typescript": "^5.9.2"
