@@ -1,6 +1,8 @@
 # opus-grok-orch
 
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/MehdiMamas/opus-grok-orch/badge)](https://scorecard.dev/viewer/?uri=github.com/MehdiMamas/opus-grok-orch)
+[![codecov](https://codecov.io/gh/MehdiMamas/opus-grok-orch/graph/badge.svg)](https://codecov.io/gh/MehdiMamas/opus-grok-orch)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17250/badge)](https://www.bestpractices.dev/projects/17250)
 
 A Cursor setup that keeps raw file contents out of the main model's context, plus a benchmark ("Harbor") that measures whether it helps.
 
